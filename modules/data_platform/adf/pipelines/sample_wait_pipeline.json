@@ -1,0 +1,14 @@
+{
+  "name": "pl_sample_wait",
+  "properties": {
+    "activities": [
+      {
+        "name": "Wait1",
+        "type": "Wait",
+        "typeProperties": { "waitTimeInSeconds": 5 }
+      }
+    ],
+    "annotations": ["sample", "dev"],
+    "runDimensions": {}
+  }
+}
